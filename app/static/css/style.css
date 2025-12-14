@@ -1,0 +1,202 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 20px;
+  background-color: #f8f9fa;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.container {
+  display: flex;
+  height: calc(100vh - 80px);
+  gap: 20px;
+}
+
+/* Left Panel */
+.left-panel {
+  flex: 1;
+  background-color: #ffffff;
+  border-radius: 10px;
+  padding: 20px;
+  overflow-y: auto;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
+}
+
+.left-panel h2 {
+  margin-top: 0;
+  color: #4a5568;
+}
+
+#pdfForm input[type="file"] {
+  margin-bottom: 10px;
+}
+
+button {
+  padding: 10px 20px;
+  background-color: #5a67d8;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #434190;
+}
+
+#pdfList {
+  margin-top: 20px;
+  padding-left: 0;
+}
+
+#pdfList div {
+  background: #edf2f7;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 5px;
+  font-size: 14px;
+}
+
+/* Right Panel */
+.right-panel {
+  flex: 2;
+  background-color: #ffffff;
+  border-radius: 10px;
+  padding: 20px;
+  overflow-y: auto;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
+}
+
+.right-panel h2 {
+  margin-top: 0;
+  color: #4a5568;
+}
+
+#output {
+  margin-top: 20px;
+  text-align: left;
+  background: #f7fafc;
+  padding: 20px;
+  border-radius: 8px;
+  min-height: 400px;
+}
+
+/* Progress Bar */
+.progress-bar {
+  width: 100%;
+  background-color: #e2e8f0;
+  border-radius: 5px;
+  margin-top: 10px;
+  overflow: hidden;
+  height: 12px;
+}
+
+.progress-fill {
+  width: 0%;
+  height: 100%;
+  background-color: #5a67d8;
+  transition: width 0.4s ease-in-out;
+  border-radius: 5px;
+}
+
+/* Green fill while processing chunks */
+.progress-fill.processing {
+  background-color: #38a169;
+}
+
+/* Loader Spinner */
+.loader {
+  border: 6px solid #f3f3f3;
+  border-top: 6px solid #5a67d8;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  margin: 30px auto;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+/* Status Message Text */
+#processingStatus {
+  font-size: 16px;
+  color: #2d3748;
+  margin-top: 15px;
+  font-weight: 600;
+  text-align: center;
+  padding: 10px;
+  background-color: #edf2f7;
+  border-radius: 6px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+/* MCQ Item Styling */
+.mcq-item {
+  margin-bottom: 20px;
+  padding: 14px;
+  background: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+  line-height: 1.6;
+  color: #333;
+}
+
+.mcq-item strong {
+  color: #2d3748;
+}
+
+.mcq-item span {
+  color: #38a169;
+  font-weight: bold;
+}
+
+.mcq-container label {
+  cursor: pointer;
+  margin: 6px 0;
+}
+
+body.dark-mode .mcq-item {
+  background-color: #2d3748 !important;
+  color: #f7fafc !important;
+  border: 1px solid #4a5568 !important;
+}
+
+body.dark-mode .mcq-item strong {
+  color: #fbd38d !important;
+}
+
+body.dark-mode .mcq-item span {
+  color: #68d391 !important;
+}
+
+body.dark-mode .mcq-container label {
+  color: #e2e8f0 !important;
+}
+
+.mcq-container {
+  background-color: #ffffff;
+  color: #2d3748;
+  border-radius: 8px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+  margin-bottom: 20px;
+  padding: 12px;
+}
+
+/* Dark mode override */
+body.dark-mode .mcq-container {
+  background-color: #2d3748;
+  color: #f7fafc;
+  border: 1px solid #4a5568;
+}
